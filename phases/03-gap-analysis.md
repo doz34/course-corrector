@@ -32,7 +32,7 @@ Both Baseline and Reality Profiles are assembled from Phases 1-2.
 5. **Calculate preliminary alignment score.** Using the alignment-auditor's dimensional scores:
    ```
    Alignment Score = (Intent Fidelity × 0.25) + (Scope Adherence × 0.20)
-                   + (Constraint Integrity × 0.20) + (Success Criteria × 0.20)
+                   + (Constraint Integrity × 0.20) + (Success Trajectory × 0.20)
                    + (JTBD Alignment × 0.15)
    ```
 

@@ -142,12 +142,12 @@ User walkthrough:
 
 - Alignment Score: 1.78/5.0 — **Severe Drift**
 - Document Quality: 4.30/5.0
-- Final Score (60/40): 2.81/5.0 — Below threshold
+- Final Score (60/40): 2.79/5.0 — Below threshold
 
 **Below-threshold protocol**: One clarification loop on Completeness (weakest dimension). After loop:
 
 - Document Quality: 4.50/5.0
-- Final Score: 2.89/5.0 — Still below threshold, delivered with quality warning.
+- Final Score: 2.87/5.0 — Still below threshold, delivered with quality warning.
 
 **Note**: The low final score reflects the severe alignment. Document quality is strong, but the project is severely off track. This is an accurate representation.
 

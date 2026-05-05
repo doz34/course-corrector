@@ -45,9 +45,9 @@
 ## 5. Drift Diagnosis
 
 ### Drift Items
-| # | Drift | Type | Root Cause | Intentionality | Health |
-|---|-------|------|------------|----------------|--------|
-| [N] | [description] | [type from taxonomy] | [root cause] | [Deliberate/Accidental] | [Healthy adaptation/Unhealthy drift] |
+| # | Drift | Type | Root Cause | Intentionality | Severity | Health |
+|---|-------|------|------------|----------------|----------|--------|
+| [N] | [description] | [type from taxonomy] | [root cause] | [Deliberate/Accidental] | [Critical/Major/Minor] | [Healthy adaptation/Unhealthy drift] |
 
 ### Pattern Analysis
 [Are drifts isolated or systemic? Is there a single root cause connecting multiple drifts?]
@@ -63,7 +63,7 @@
 
 | # | Action | Strategy | Impact | Urgency | Owner | Timeline | Success Signal |
 |---|--------|----------|--------|---------|-------|----------|----------------|
-| [N] | [specific action] | [Realign/Rebaseline/Accept/Escalate] | [H/M/L] | [H/M/L] | [who] | [when] | [how to know] |
+| [N] | [specific action] | [Realign/Rebaseline/Accept/Escalate] | [1-5] | [1-5] | [who] | [when] | [how to know] |
 
 ### Sequencing
 1. [First correction — reason it goes first]

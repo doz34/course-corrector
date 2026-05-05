@@ -15,7 +15,7 @@
 
 ### Priority 1: [Action Title]
 - **What**: [specific action]
-- **Strategy**: [Realign / Rebaseline]
+- **Strategy**: [Realign / Rebaseline / Accept / Escalate]
 - **Owner**: [role or person]
 - **Timeline**: [date or duration]
 - **Success Signal**: [how to know it worked]

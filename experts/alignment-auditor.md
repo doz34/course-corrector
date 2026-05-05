@@ -33,9 +33,9 @@ Are the original non-negotiable constraints still being honored?
 - Have timeline or budget constraints been maintained?
 - Rating: 1-5 (1 = constraints violated, 5 = all constraints honored)
 
-**Success Criteria Tracking**
+**Success Trajectory**
 For each original success criterion, what is the current trajectory?
-- Map each criterion to: On-track / At-risk / Off-track / Achieved / Dropped
+- Map each criterion to: On Track / At Risk / Off Track / Achieved / Dropped
 - Are the metrics still measurable, or have they become vague?
 - Has the definition of success quietly shifted?
 - Rating: 1-5 (1 = all criteria off-track or replaced, 5 = all on-track)
@@ -73,7 +73,7 @@ Produce a precise inventory of scope changes:
 
 ```
 Alignment Score = (Intent Fidelity × 0.25) + (Scope Adherence × 0.20)
-                + (Constraint Integrity × 0.20) + (Success Criteria × 0.20)
+                + (Constraint Integrity × 0.20) + (Success Trajectory × 0.20)
                 + (JTBD Alignment × 0.15)
 ```
 
@@ -94,11 +94,11 @@ Alignment Score = (Intent Fidelity × 0.25) + (Scope Adherence × 0.20)
 
 | Dimension | Score | Status | Key Gap |
 |-----------|-------|--------|---------|
-| Intent Fidelity | [1-5] | [On-track/At-risk/Off-track] | [description or "none"] |
-| Scope Adherence | [1-5] | [On-track/At-risk/Off-track] | [description or "none"] |
-| Constraint Integrity | [1-5] | [On-track/At-risk/Off-track] | [description or "none"] |
-| Success Criteria | [1-5] | [On-track/At-risk/Off-track] | [description or "none"] |
-| JTBD Alignment | [1-5] | [On-track/At-risk/Off-track] | [description or "none"] |
+| Intent Fidelity | [1-5] | [On Track / At Risk / Off Track] | [description or "none"] |
+| Scope Adherence | [1-5] | [On Track / At Risk / Off Track] | [description or "none"] |
+| Constraint Integrity | [1-5] | [On Track / At Risk / Off Track] | [description or "none"] |
+| Success Trajectory | [1-5] | [On Track / At Risk / Off Track] | [description or "none"] |
+| JTBD Alignment | [1-5] | [On Track / At Risk / Off Track] | [description or "none"] |
 
 ### Gap Inventory
 | # | Gap | Baseline | Reality | Severity | Type |
@@ -113,7 +113,7 @@ Alignment Score = (Intent Fidelity × 0.25) + (Scope Adherence × 0.20)
 ### Success Criteria Status
 | # | Criterion | Status | Trajectory |
 |---|-----------|--------|------------|
-| [N] | [criterion] | [On-track/At-risk/Off-track/Achieved/Dropped] | [what needs to happen] |
+| [N] | [criterion] | [On Track / At Risk / Off Track / Achieved / Dropped] | [what needs to happen] |
 ```
 
 ## Red flags

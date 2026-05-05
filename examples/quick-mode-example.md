@@ -138,9 +138,9 @@ Recommended: 2026-05-20 (2 weeks)
 | Traceability (0.20) | 4.0 | Each gap traced to DO artifact section |
 | Completeness (0.15) | 3.5 | Covered all dimensions; env changes minimal |
 | Coherence (0.15) | 4.0 | Narrative consistent throughout |
-| **Document Quality** | **4.02/5.0** | |
+| **Document Quality** | **4.05/5.0** | |
 | **Alignment Score** | **3.30/5.0** | |
-| **Final Score (60/40)** | **3.59/5.0** | Pass threshold: 3.5 |
+| **Final Score (60/40)** | **3.60/5.0** | Pass threshold: 3.5 |
 
 Mode: Quick | Domain: ai-projects
 
